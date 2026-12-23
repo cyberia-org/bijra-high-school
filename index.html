@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🏫 Bijra High School — Bijra, Durgapur</title>
+  <meta name="description" content="Bijra High School — High school at H8JW+GX4, Bijra Mahali Para Rd, near IQ City Hospital, Bijra, Durgapur, West Bengal 713205. Hours: 10:30 AM – 4 PM. Pure Rust + WASM campus guide." />
+  <meta property="og:title" content="Bijra High School — Bijra, Durgapur" />
+  <meta property="og:description" content="H8JW+GX4, Bijra Mahali Para Rd, near IQ City Hospital, Bijra, West Bengal 713205 — Pure Rust + WASM interactive school guide." />
+  <meta property="og:image" content="https://cyberia-org.github.io/bijra-high-school/assets/site-960.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="emblem" aria-hidden="true">🏫</span>
+        <span>Bijra High School</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#programs">Campus Guide</a>
+        <a href="#location">Location</a>
+        <a href="./cocomo.html">COCOMO</a>
+      </nav>
+      <span id="wasm-badge" class="wasm-badge" title="Runtime engine status">Loading WASM…</span>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="handle-pill">High School · Estd. 1974 · 10:30 AM – 4 PM</span>
+        <h1 id="hero-title">Bijra High School</h1>
+        <p class="hero-sub">
+          <strong>Bijra Mahali Para Rd, near IQ City Hospital</strong>, Bijra, Durgapur, West Bengal 713205 (<code>H8JW+GX4</code>).
+          Explore academic streams, the Prafulla Chandra Science Lab, and visitor checklists below.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://maps.app.goo.gl/tuYrSRyHYoajpRE79" target="_blank" rel="noopener noreferrer">
+            📍 Open in Google Maps
+          </a>
+          <a class="btn btn-secondary" href="#programs">
+            🎓 Explore Campus Guide
+          </a>
+        </div>
+        <ul class="topic-pills" aria-label="School highlights">
+          <li>⏰ 10:30 AM – 4 PM</li>
+          <li>📍 H8JW+GX4 · Near IQ City Hospital</li>
+          <li>📮 Durgapur 713205</li>
+        </ul>
+      </div>
+      <figure class="hero-media">
+        <picture>
+          <img
+            id="hero-img"
+            src="assets/site-960.jpg"
+            srcset="assets/site-480.jpg 480w, assets/site-960.jpg 960w, assets/site-1440.jpg 1440w"
+            sizes="(max-width: 860px) 92vw, (max-width: 1280px) 46vw, 540px"
+            alt="Entrance archway of Bijra High School (Estd. 1974) and Prafulla Chandra Science Lab building in Bijra, Durgapur"
+            width="1440"
+            height="1080"
+            decoding="async"
+            fetchpriority="high"
+          />
+        </picture>
+        <figcaption class="hero-caption">
+          <span>Bijra High School · Main Gate &amp; Science Lab</span>
+          <span class="caption-loc">H8JW+GX4, Bijra, Durgapur</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="programs" class="section" aria-labelledby="programs-title">
+      <div class="section-head">
+        <div>
+          <h2 id="programs-title">Academic &amp; Campus Guide</h2>
+          <p class="section-sub">Filter secondary &amp; higher secondary overview modules powered by Pure Rust + WebAssembly.</p>
+        </div>
+        <div class="checklist-bar" aria-live="polite">
+          <span>Visit Checklist: <strong id="checklist-count">0</strong> items</span>
+          <button id="clear-checklist" class="btn-mini" type="button">Clear</button>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div id="tabs" class="tabs" role="tablist" aria-label="Campus categories"></div>
+        <label class="search-wrap" for="search">
+          <span class="sr-only">Search campus guide</span>
+          <input id="search" type="search" placeholder="Search science lab, WBBSE, 10:30…" autocomplete="off" />
+        </label>
+      </div>
+
+      <div id="program-grid" class="module-grid" aria-live="polite"></div>
+      <p class="disclaimer">Note: School name, category, hours (10:30 AM–4 PM), address, and campus gate photograph are from the verified Google Maps listing; guide cards above represent standard high-school campus &amp; academic overviews.</p>
+    </section>
+
+    <section id="location" class="section" aria-labelledby="location-title">
+      <div class="location-card">
+        <div>
+          <span class="location-kicker">Verified Google Maps Listing · High School</span>
+          <h2 id="location-title">Bijra High School</h2>
+          <p class="location-addr">H8JW+GX4, Bijra Mahali Para Rd, near IQ City Hospital, Corporation No 2, Durgapur Municipal, Bijra, West Bengal 713205</p>
+          <p class="location-meta">Hours: 10:30 AM – 4 PM</p>
+        </div>
+        <a class="btn btn-primary" href="https://maps.app.goo.gl/tuYrSRyHYoajpRE79" target="_blank" rel="noopener noreferrer">
+          Get Directions →
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Bijra High School · Built with Pure Rust + WebAssembly by <a href="https://github.com/cyberia-org" target="_blank" rel="noopener noreferrer">cyberia-org</a>.</p>
+      <p>📊 <a href="./cocomo.html">COCOMO II.2000 Web Report</a> · <a href="https://github.com/cyberia-org/bijra-high-school/blob/main/docs/COCOMO-2000-REPORT.md" target="_blank" rel="noopener noreferrer">Markdown Report</a> · <a href="https://github.com/cyberia-org/bijra-high-school" target="_blank" rel="noopener noreferrer">Source on GitHub</a></p>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

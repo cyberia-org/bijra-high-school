@@ -1,0 +1,15 @@
+{
+  "name": "school-wasm",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "school_wasm_bg.wasm",
+    "school_wasm.js",
+    "school_wasm.d.ts"
+  ],
+  "main": "school_wasm.js",
+  "types": "school_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
